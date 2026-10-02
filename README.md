@@ -12,7 +12,7 @@
 
 ## 👋 About Me
 
-🎓 **Physics student**, Universidad Nacional De Colombia  
+🎓 **BSc Physics**, Universidad Nacional De Colombia  
 🌌 Interested in **cosmology, inflationary models, dark matter and GR**  
 📊 Using computational tools for **theoretical and experimental analysis**
 
