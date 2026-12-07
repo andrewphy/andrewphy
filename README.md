@@ -5,7 +5,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Physics+Student;Cosmology+%26+Inflation;Dark+Matter+Research;General+Relativity" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Physicist;Cosmology+%26+Inflation;Dark+Matter+Research;General+Relativity" />
 </p>
 
 ---
